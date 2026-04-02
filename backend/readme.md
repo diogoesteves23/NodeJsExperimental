@@ -1,7 +1,1 @@
-test project tutorial
-
-
-diogo2397esteves_db_user
-Jt9OAQXw4HeLUmm8
-
-mongodb+srv://diogo2397esteves_db_user:Jt9OAQXw4HeLUmm8@mycluster.gk82yte.mongodb.net/
+My recent experimental with Node.Js, apply and construction metodologies learning on watching tutorials!!
